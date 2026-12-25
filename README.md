@@ -179,3 +179,7 @@ final router = GoRouter(routes: [
 ---
 
 *Built with Flutter Web 3.x + Material 3 · Lexend typeface · NexaCorp EMS*
+
+## Snapshot status
+
+The dashboard, employee directory and departments use sample data. Several navigation items still open placeholder screens. This checkout also lacks the fonts and image directory declared in `pubspec.yaml`. Restore those assets before building the Flutter app.
