@@ -1,0 +1,24 @@
+
+# Local configuration and generated files
+.DS_Store
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+node_modules/
+venv/
+.venv/
+__pycache__/
+.dart_tool/
+build/
+dist/
+target/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.pem
+*.key
+*.keystore
